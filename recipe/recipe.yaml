@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: azure-mgmt-netapp
-  version: "19.0.0"
+  version: "19.1.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/azure_mgmt_netapp-${{ version }}.tar.gz
-  sha256: 5c079abcac21fcc67b081789528beef8edd8df866582d07b091f17b3c9383287
+  sha256: 58c29e4951342ca334a643f25b13403e1bcad994b4ee2478a887e5ec1557eecb
 
 build:
   number: 0
